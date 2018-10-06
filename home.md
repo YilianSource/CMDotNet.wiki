@@ -1,5 +1,3 @@
-<title>Home</title>
-
 # Welcome to the CMDotNet wiki!
 
 If you want to find out how to use the library, follow the guide below!
