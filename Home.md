@@ -8,8 +8,8 @@ If you want to find out how to use the library, follow the guide below!
 
 1.  Installing the sources
 2.  Creating commands
-    1.  Registering your commands
-    2.  Creating more advanced commands
+    1.  [Defining commands](getting-started/Defining%20Commands)
+    2.  Creating parametrized commands
 3.  Handling commands
     1.  Creating your first command handler
     2.  Calling your commands
@@ -17,8 +17,8 @@ If you want to find out how to use the library, follow the guide below!
 
 ## Advanced Topics
 
-1. Creating a 'help' command
+1.  Creating a 'help' command
 
 ## Integrations
 
-1. Integrating CMDotNet into Unity3D
+1.  Integrating CMDotNet into Unity3D
