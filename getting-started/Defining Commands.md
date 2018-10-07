@@ -38,4 +38,4 @@ public void SayHello()
 
 _Note that creating commands and aliases that share the same name will result in unexpected and faulty behaviours._
 
-Continue with [[Creating Parametrized Command|Creating Parametrized Command]] to learn how to create commands that can be called with arguments!
+Continue with [[Creating Parametrized Commands|Creating Parametrized Commands]] to learn how to create commands that can be called with arguments!
