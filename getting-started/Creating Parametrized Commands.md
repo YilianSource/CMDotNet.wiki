@@ -21,7 +21,7 @@ Note that now the command `square` (without the passed argument) will no longer 
 
 ## Using Remainder Parameters
 
-If you need an argument to stretch over several spaces, you can decorate the corresponding parameter with a `RemainderAttribute`.  
+If you need an argument to stretch over several spaces, you can decorate the corresponding parameter with a `Remainder`-attribute.  
 **Note that only the last parameters of a method will be detected as a remainder parameter!**
 
 ```cs
@@ -33,5 +33,22 @@ public void Print([Remainder]string text)
 ```
 
 This can now be called via `print hello!` or `print hello, this is a longer text`, anything that stretches over 1 or more arguments.
+
+## Using `params`-Arrays
+
+Another useful feature is the implemention of the `params`-arrays. It basically functions like the `Remainder`-attribute, but it feeds the remaining arguments into a typed array.
+
+```cs
+[Command("sum")]
+public void SumNumbers(params int[] nums)
+{
+    int sum = 0;
+    for (int i = 0; i < nums.Length; i++)
+        sum += nums[i];
+    Console.WriteLine($"The sum of the numbers is { sum }!");
+}
+```
+
+---
 
 Now that we learned how to create commands, we will create our first command handler in [[Creating Your First Command Handler|Creating Your First Command Handler]].
