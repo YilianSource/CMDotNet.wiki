@@ -6,10 +6,10 @@ If you want to find out how to use the library, follow the guide below!
 
 ## Getting Started
 
-1.  Installing the sources
+1.  [[Installing the sources|Installing The Sources]]
 2.  Creating commands
     1.  [[Defining commands|Defining Commands]]
-    2.  Creating parametrized commands
+    2.  [[Creating parametrized commands|Creating Parametrized Commands]]
 3.  Handling commands
     1.  Creating your first command handler
     2.  Calling your commands

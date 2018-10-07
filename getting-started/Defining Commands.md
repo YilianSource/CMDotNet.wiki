@@ -29,11 +29,11 @@ Here we defined a new command called **ping**, that will print "Pong!" to the co
 Another attribute that can be useful, is the `AliasAttribute`. This defines an array of aliases that can be used instead of the command name.
 
 ```cs
-[Command("hello"), Alias("hi", "hey", "hello")]
+[Command("hello"), Alias("hi", "hey")]
 public void SayHello() 
 { 
     Console.WriteLine("Hello!"); 
 }
 ```
 
-**Note that creating commands and aliases that share the same name will result in unexpected and faulty behaviours.**
+_Note that creating commands and aliases that share the same name will result in unexpected and faulty behaviours._
