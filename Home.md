@@ -8,7 +8,7 @@ If you want to find out how to use the library, follow the guide below!
 
 1.  Installing the sources
 2.  Creating commands
-    1.  [Defining commands](getting-started/Defining%20Commands)
+    1.  [[Defining commands][Defining_Commands]]
     2.  Creating parametrized commands
 3.  Handling commands
     1.  Creating your first command handler
