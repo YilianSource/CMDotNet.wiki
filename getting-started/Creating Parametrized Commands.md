@@ -51,4 +51,4 @@ public void SumNumbers(params int[] nums)
 
 ---
 
-Now that we learned how to create commands, we will create our first command handler in [[Creating Your First Command Handler|Creating Your First Command Handler]].
+What if we would want to use more advanced types for our methods though? We'll go through this topic in [[Creating custom argument types|Creating Custom Argument Types]].
