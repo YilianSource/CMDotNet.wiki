@@ -39,4 +39,4 @@ This allows you to use pretty much any type as a command parameter, as long as t
 
 ---
 
-Now that we learned how to create commands, we will create our first command handler in [[Creating Your First Command Handler|Creating Your First Command Handler]].
+Now that we learned how to create commands, we will create our first command handler in [[Handling Commands|Handling Commands]].
